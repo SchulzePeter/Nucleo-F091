@@ -1,0 +1,12 @@
+# complete Output folder 
+Output/
+
+Setup/
+System/
+
+
+
+# SEGGER Embedded Studio
+*.emSession
+*.emProject
+*.jlink
